@@ -23,6 +23,9 @@ affects what a page or screen looks like — before telling Nigel it's done.
    trying to confirm is fixed.
 4. **Re-screenshot after every real fix**, not just the first attempt. A plausible-looking
    diff is not the same as a correct render — confirm the specific defect is actually gone.
+5. **For web pages, also check for AI-design tells.** If Hallmark is installed, run its
+   `sloplint --render` on the page (see [[../references/component-libraries.md]]). A page can
+   render correctly and still look machine-made.
 
 ---
 

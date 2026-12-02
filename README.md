@@ -14,8 +14,9 @@ you're adding something, keep it that way — that's what makes this safe to reu
 - **`skills/`** — specific behavioural guidance, one file per situation (visual verification,
   matching a project's stack, planning before big changes, shipping a preview, verifying
   facts before publishing them, git hygiene).
-- **`references/`** — tools and component sources I like pulling from, and the one rule for
-  using each without dragging in a mismatched dependency.
+- **`references/`** — design tools and component sources I like pulling from (including
+  skills that strip out AI-design and AI-writing tells), when to use each, and the one rule
+  for using each without dragging in a mismatched dependency.
 - **`LEARNINGS.md`** — a running log of general lessons, so the same gotcha doesn't get
   re-discovered on every project.
 
